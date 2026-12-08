@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ParkoloHaz.Tests/ParkoloHaz.Tests.csproj" />
+  <Project Path="ParkoloHaz.csproj" />
+</Solution>
